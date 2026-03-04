@@ -1,5 +1,5 @@
 public class Main {
-
+/*
 
     public static void main() {
     Building building = new Building("Tranto's Lejligheder");
@@ -42,4 +42,6 @@ public class Main {
 
 
     }
+    */
+
 }
