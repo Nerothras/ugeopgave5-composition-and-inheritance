@@ -8,6 +8,8 @@ public class Room {
 
     Room(String name) {
         this.name = name;
+        this.lamps = new ArrayList<>();
+        this.windows = new ArrayList<>();
     }
 
     public void addLamp(Lamp lamp){
@@ -36,7 +38,7 @@ public class Room {
     int getTotalWatt(){
         int total = 0;
         for(Lamp lamp : lamps){
-            (total += lamp.getWatt())
+            total += lamp.getWatt();
 
         }
         return total;
@@ -52,15 +54,25 @@ public class Room {
     }
 
 
-    void printRoom(){
-        System.out.println(name + " (" + lamps.size() + " /n lamper, " + windows.size() + "/n vinduer)");
+    public void printRoom(){
 
+            System.out.println(name + " (" + lamps.size() + " lamper, " + windows.size() + " vinduer)");
+
+            System.out.print("  Lamper: ");
+            for(int i=0; i<lamps.size(); i++){
+                System.out.print(lamps.get(i));
+                if(i<lamps.size()-1) System.out.print(", ");
+            }
+            System.out.println(" (total: " + getTotalWatt() + "W)");
+
+            System.out.print("  Vinduer: ");
+            for(int i=0; i<windows.size(); i++){
+                System.out.print(windows.get(i));
+                if(i<windows.size()-1) System.out.print(", ");
+            }
+            System.out.println("\n");
 
     }
-
-
-
-
 }
 
 

@@ -2,6 +2,7 @@ public class Main {
 
 
     public static void main() {
+    Building building = new Building("Tranto's Lejligheder");
 
     Room room1 = new Room("Køkken");
     room1.addLamp(new Lamp (30, true));
@@ -31,7 +32,11 @@ public class Main {
 
 
 
+    building.addRoom(room1);
+    building.addRoom(room2);
+    building.addRoom(room3);
 
+    building.printBuilding();
 
 
 

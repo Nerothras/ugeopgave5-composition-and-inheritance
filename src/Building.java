@@ -1,8 +1,8 @@
 import java.util.ArrayList;
 
 class Building {
-    private String name;
-    private ArrayList<Room> rooms;
+    private final String name;
+    private final ArrayList<Room> rooms;
 
     public Building(String name) {
         this.name = name;
@@ -25,10 +25,9 @@ class Building {
     }
 
     public void printBuilding() {
-        System.out.println("Building: " + name);
-        for (Room room : rooms) { room.printRoom(); }
-        System.out.println("Total lamps in building: " + getTotalLampCount());
-        System.out.println("Total watt in building: " + getTotalWatt());
+        System.out.println("=== " + name + " ===\n");
+        for(Room room : rooms) room.printRoom();
+        System.out.println("Total: " + getTotalLampCount() + " lamper, " + getTotalWatt() + "W");
     }
 }
 
